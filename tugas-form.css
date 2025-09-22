@@ -1,0 +1,115 @@
+/* CSS FORM */
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* height: 100vh; */
+}
+
+h1{
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    background-color: white;
+    width: 600px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-size: 1rem;
+    color: #333;
+}
+
+form input {
+    width: auto;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+input:focus {
+    border-color: blue;
+    outline: none;
+    border-width: 2px;
+}
+
+.div1{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.div2{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.div-1{
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+}
+
+.div-2{
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    gap: 5px;
+}
+
+
+button{
+    padding: 8px;
+    margin-top: 25px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(5, 83, 253);
+    color: #f9f9f9;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+select {
+    padding: 12px;
+    border: 1px solid blue;
+    border-radius: 12px;
+}
+
+
+/* CSS TABEL */
+table{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 80%;
+    margin: auto;
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    box-shadow: 5px 5px 5px rgb(59, 59, 59);
+}
+
+tr > th {
+    background-color: aqua;
+}
+
+th, td{
+    padding: 10px;
+}
